@@ -5,6 +5,6 @@ Type = Package
 Target = breeze
 
 [Action]
-Description = Reemplazando el wallpaper generico con el de Lumina...
+Description = Reemplazando el wallpaper por defecto de Breeze con el de Lumina...
 When = PostTransaction
-Exec = /bin/sh -c 'cp -f /usr/share/lumina/lumina-wallpaper.png /usr/share/wallpapers/Next/contents/images/1920x1080.png && cp -f /usr/share/lumina/lumina-wallpaper.png /usr/share/wallpapers/Next/contents/images/5120x2880.png'
+Exec = /bin/sh -c 'for dir in /usr/share/wallpapers/Next/contents/images /usr/share/wallpapers/Next/contents/images_dark; do [ -d "$dir" ] || continue; for img in "$dir"/*.png; do [ -f "$img" ] && cp -f /usr/share/lumina/lumina-wallpaper.png "$img"; done; done'

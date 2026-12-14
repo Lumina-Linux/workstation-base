@@ -3,5 +3,5 @@ activityId=
 plugin=org.kde.plasma.desktop
 
 [Containments][1][Wallpaper][org.kde.image][General]
-Image=/usr/share/backgrounds/lumina/wallpaper.png
-PreviewImage=/usr/share/backgrounds/lumina/wallpaper.png
+Image=/usr/share/lumina/lumina-wallpaper.png
+PreviewImage=/usr/share/lumina/lumina-wallpaper.png
