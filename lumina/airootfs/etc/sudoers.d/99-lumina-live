@@ -1,0 +1,2 @@
+# Live session only — removed during installation cleanup
+luminauser ALL=(ALL:ALL) NOPASSWD: ALL
