@@ -11,10 +11,10 @@ slideshow: "show/welcome.qml"
 strings:
     productName:         Lumina Workstation
     shortProductName:    Lumina
-    version:             2026.07
-    shortVersion:        2026.07
-    versionedName:       Lumina Linux 2026.07
-    shortVersionedName:  Lumina 2026.07
+    version:             2026.12
+    shortVersion:        2026.12
+    versionedName:       Lumina Linux 2026.12
+    shortVersionedName:  Lumina 2026.12
     bootloaderEntryName: Lumina Workstation
     productUrl:          https://luminalinux.org
     supportUrl:          https://luminalinux.org/support
